@@ -41,14 +41,14 @@ export function middleware(request) {
   // Redirect when ?ad=ad
   if (adParam === 'ad') {
     return NextResponse.redirect(
-      'https://bcqc.net/2p3zcqe',
+      'https://bcqc.net/57th2ca',
       { status: 301 }
     )
   }
 
   // Default redirect
   return NextResponse.redirect(
-    'https://bcqc.net/2p3zcqe',
+    'https://bcqc.net/57th2ca',
     { status: 302 }
   )
 }
