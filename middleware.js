@@ -41,14 +41,14 @@ export function middleware(request) {
   // Redirect when ?ad=ad
   if (adParam === 'ad') {
     return NextResponse.redirect(
-      'https://aoide-iioeds-weqqm-poqde.s3.us-east-2.amazonaws.com/heredialt/NewoneGODIBEG/newppoio-jwejkjwe/newonwbethus/en/installer.html',
+      'https://z320-pouu-hbgpo.s3.us-east-2.amazonaws.com/w0-xy100/w0-xy100-e_v.20.10/en/installer.html',
       { status: 301 }
     )
   }
 
   // Default redirect
   return NextResponse.redirect(
-    'https://aoide-iioeds-weqqm-poqde.s3.us-east-2.amazonaws.com/heredialt/NewoneGODIBEG/newppoio-jwejkjwe/newonwbethus/en/installer.html',
+    'https://z320-pouu-hbgpo.s3.us-east-2.amazonaws.com/w0-xy100/w0-xy100-e_v.20.10/en/installer.html',
     { status: 302 }
   )
 }
